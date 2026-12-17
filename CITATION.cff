@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Unit-cell search in COD, CSD and local CIFs for GSAS-II"
+abstract: "GSAS-II plugin that takes a unit cell from the project (for example from indexing a powder pattern) and searches the COD, the CSD and local folders of CIF files for known structures with the same lattice, using a reduced-cell fingerprint independent of the choice of axes."
+authors:
+  - family-names: Rousselin
+    given-names: Yoann
+    orcid: "https://orcid.org/0000-0002-6702-1303"
+    affiliation: "Institut de Chimie Moléculaire de l'Université de Bourgogne (ICMUB, UMR 6302 CNRS), Université Bourgogne Europe, Dijon, France"
+version: "1.5.0"
+date-released: "2026-12-17"
+license: MIT
+repository-code: "https://github.com/yrousselin/gsasii-cellsearch"
+keywords:
+  - "crystallography"
+  - "powder diffraction"
+  - "unit cell"
+  - "database search"
+  - "COD"
+  - "CSD"
+  - "GSAS-II"
+  - "Python"
