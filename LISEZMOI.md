@@ -1,5 +1,7 @@
 # Recherche par maille dans la COD, la CSD et des CIF locaux pour GSAS-II
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25333669.svg)](https://doi.org/10.5281/zenodo.25333669)
+
 *[English version: README.md](README.md)*
 
 Extension pour **GSAS-II**. Elle prend une maille de votre projet, par exemple le résultat de l'indexation d'un diagramme de poudre, et cherche des **structures connues ayant le même réseau** dans :
@@ -83,6 +85,15 @@ python g2_cellsearch.py --help                             # toutes les options
 - Les surstructures et sous-mailles ne sont pas recherchées.
 - L'option ICSD ouvre seulement la page web de l'ICSD. L'adresse est réglée pour l'accès CNRS ; modifiez-la avec `--icsd-url`.
 - Développé et utilisé sur macOS. Windows devrait fonctionner, mais n'a pas encore été testé complètement. Vos retours sont les bienvenus.
+
+
+## Comment citer
+
+Si vous utilisez cet outil dans vos travaux, merci de le citer :
+
+> Rousselin, Y. (2026). *Unit-cell search in COD, CSD and local CIFs for GSAS-II* (version 1.5.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25333669
+
+Ce DOI renvoie toujours vers la dernière version ; chaque version a aussi son propre DOI sur Zenodo. Le bouton **Cite this repository** de GitHub donne la même référence aux formats APA et BibTeX.
 
 ## Crédits et références
 

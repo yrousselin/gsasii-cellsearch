@@ -1,5 +1,7 @@
 # Unit-cell search in COD, CSD and local CIFs for GSAS-II
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25333669.svg)](https://doi.org/10.5281/zenodo.25333669)
+
 *[Version française : LISEZMOI.md](LISEZMOI.md)*
 
 A plugin for **GSAS-II** that takes a unit cell from your project, for example the result of indexing a powder pattern, and looks for **known structures with the same lattice** in:
@@ -83,6 +85,15 @@ python g2_cellsearch.py --help                             # all options
 - Supercells and subcells are not searched.
 - The ICSD option only opens the ICSD web page. The address is set for the CNRS access; change it with `--icsd-url`.
 - Developed and used on macOS. Windows should work, but has not been fully tested yet. Feedback is welcome.
+
+
+## How to cite
+
+If you use this tool in your work, please cite it:
+
+> Rousselin, Y. (2026). *Unit-cell search in COD, CSD and local CIFs for GSAS-II* (version 1.5.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25333669
+
+This DOI always points to the latest version; each release also has its own DOI on Zenodo. The **Cite this repository** button on GitHub gives the same reference in APA and BibTeX formats.
 
 ## Credits and references
 
